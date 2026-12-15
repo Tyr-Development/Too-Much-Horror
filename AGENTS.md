@@ -1,10 +1,10 @@
 # Too Much Horror — local contributor and agent contract
 
-Shared repository: heatwaveqc/Tyr-Development-Standards
+Shared repository: Tyr-Development/Tyr-Development-Standards
 Governance ref: main (resolve full SHA at session startup)
 Profile: Minecraft
 
-Resolve current shared main SHA at startup; read [shared AGENTS.md](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/AGENTS.md) and applicable routes (including Minecraft profile) at that exact snapshot. Record the SHA. Recheck before mutations/build decisions, material scope changes and handoff; reload at a safe transaction boundary. Follow [adoption](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/workflows/adoption.md). If unavailable stop affected mutations. Keep executable tooling and software/artifact pins immutable.
+Resolve current shared main SHA at startup; read [shared AGENTS.md](https://github.com/Tyr-Development/Tyr-Development-Standards/blob/main/AGENTS.md) and applicable routes (including Minecraft profile) at that exact snapshot. Record the SHA. Recheck before mutations/build decisions, material scope changes and handoff; reload at a safe transaction boundary. Follow [adoption](https://github.com/Tyr-Development/Tyr-Development-Standards/blob/main/workflows/adoption.md). If unavailable stop affected mutations. Keep executable tooling and software/artifact pins immutable.
 
 Resolve this repository's current main SHA and read its root AGENTS.md and applicable normative local routes at that snapshot even when developing elsewhere. General policy belongs upstream; branch-local instruction copies are non-authoritative. Correct stale copies during ordinary reconciliation. Intentional instruction changes require reviewed PRs to main. Recheck both main snapshots at safe boundaries; stop affected mutations if unavailable.
 
